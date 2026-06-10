@@ -2,6 +2,8 @@
 
 This project predicts the purchase amount of customers during Black Friday sales using an **XGBoost Regressor** machine learning model. It includes a complete data processing pipeline and a modern web interface built with **Streamlit**.
 
+https://github.com/user-attachments/assets/13891f79-f056-411b-ba68-0386318335e2
+
 ## 🚀 How to Run the Web App
 
 Follow these simple steps to run the predictor on your local machine:
